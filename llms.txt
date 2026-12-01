@@ -1,0 +1,22 @@
+# Glugg
+
+> End-to-end encrypted video meetings in the browser and on iPhone and iPad. Sound and video are encrypted on each device before they are sent; the servers only pass them along. Servers in the EU (Finland and Germany). Made by BogenTech AS, Tønsberg, Norway.
+
+- Guests join with a link and a name: no app, no account. Only the host signs in, with a one-time email code.
+- Calendar, email invitations, a booking page, and Outlook, Google and iCal calendar sync.
+- Calls between two go directly between the devices when the networks allow it; otherwise they are relayed, still encrypted.
+- Screen sharing, up to 50 people, host can lock a meeting or remove someone.
+- Free to start. Glugg Pluss (NOK 29 a month or NOK 299 a year) covers group meetings and relayed calls all month; guests never pay.
+
+## Pages
+
+- [Glugg (English)](https://glugg.no/en/): what Glugg is, how it works, privacy, features, pricing and questions
+- [Glugg (Norsk)](https://glugg.no/): the same page in Norwegian
+- [Open Glugg](https://meet.glugg.no/): the app; start or join a meeting
+- [Privacy policy](https://meet.glugg.no/privacy): what the servers see and keep
+- [Terms of use](https://meet.glugg.no/terms)
+- [Terms of sale](https://meet.glugg.no/salgsvilkar)
+
+## Company
+
+- [BogenTech AS](https://www.bogentech.no): org. no. 935115086; contact@bogentech.no

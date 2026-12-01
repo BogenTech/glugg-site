@@ -1,0 +1,6 @@
+# glugg.no is the public marketing site; the app and its API live on meet.glugg.no.
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://glugg.no/sitemap.xml
